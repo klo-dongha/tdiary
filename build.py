@@ -141,16 +141,16 @@ def main():
         d = ROOT / path; d.mkdir(parents=True, exist_ok=True)
         (d / "index.html").write_text(shell(lang, title, path, main_html, alt if toc_name else None))
     home = """<main>
-<div class="hero"><img src="icon.png" alt="T의 일기 앱 아이콘"><div><h1><span>T의 일기</span></h1><p class="meta">T's Diary · iPhone</p></div></div>
-<p>그날 머문 동네, 수면·걸음·운동, 사진, 일정, 날씨가 먼저 채워진 일기 앱이에요. 일기와 기록은 이 iPhone에 저장되고, 앱에서 밖으로 보내지 않아요. 앱을 고치려고 어떤 화면과 기능을 쓰는지는 사용 통계로 받아요(설정에서 끌 수 있어요).</p>
-<p lang="en">A diary that starts with the facts of your day — places, sleep, steps, photos, events and weather. Your diary and records are stored on your iPhone, and the app doesn't send them out. To improve the app, we receive usage statistics about which screens and features are used (you can turn this off in Settings).</p>
+<div class="hero"><img src="icon.png" alt="T의 일기 앱 아이콘"><div><h1><span>T의 일기</span></h1><p class="meta">T's Diary · iPhone · Android</p></div></div>
+<p>그날 머문 동네, 수면·걸음·운동, 사진, 일정, 날씨가 먼저 채워진 일기 앱이에요. 일기와 기록은 이 폰에 저장되고, 앱에서 밖으로 보내지 않아요. 사용 통계 보내기를 고른 분께만, 앱을 고치려고 어떤 화면과 기능을 쓰는지 사용 통계로 받아요(설정에서 바꿀 수 있어요).</p>
+<p lang="en">A diary that starts with the facts of your day — places, sleep, steps, photos, events and weather. Your diary and records are stored on your phone, and the app doesn't send them out. Only if you choose to send them, we receive usage statistics about which screens and features are used, to improve the app (you can change this in Settings).</p>
 <div class="links">
 <a href="ko/privacy/">개인정보 처리방침<small>한국어</small></a>
 <a href="en/privacy/" lang="en">Privacy Policy<small>English</small></a>
 <a href="en/health-data/" lang="en">Consumer Health Data Privacy Policy<small>English</small></a>
 </div>
 <p class="meta"><a href="https://apps.apple.com/app/id6838951162">App Store에서 받기 · Download on the App Store</a></p>
-<p class="meta">개인정보 처리방침 버전 1.2는 2026년 12월 6일부터 시행해요. 그 전날까지는 <a href="ko/privacy-1.1/">버전 1.1</a>이 적용돼요.<br><span lang="en">Version 1.2 of the privacy policy takes effect on December 6, 2026. Until then, <a href="en/privacy-1.1/">version 1.1</a> applies.</span></p>
+<p class="meta">개인정보 처리방침 버전 1.3은 2026년 11월 30일부터 시행해요(Android 앱을 더하고, 사용 통계는 보내기를 고른 분께만). 11월 29일에 게시한 <a href="ko/privacy-1.2/">버전 1.2</a>는 시행하기 전에 1.3으로 바뀌었어요.<br><span lang="en">Version 1.3 of the privacy policy takes effect on November 30, 2026 (adds the Android app; usage statistics only if you choose to send them). <a href="en/privacy-1.2/">Version 1.2</a>, posted on November 29, was replaced by 1.3 before it took effect.</span></p>
 </main>"""
     (ROOT / "index.html").write_text(shell("ko", "T의 일기 · T's Diary", "", home))
     (ROOT / ".nojekyll").write_text("")
